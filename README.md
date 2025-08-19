@@ -3,6 +3,7 @@
 A production-style, AKS cluster with Istio (mTLS, traffic shaping), CI/CD (Azure DevOps), observability (Azure Monitor + Prometheus/Grafana + App Insights), and blue-green releases via Istio routing.
 
 Repo layout:
+```
 aks-istio-demo/
 ├─ infra/
 │  ├─ main.bicep
@@ -23,7 +24,7 @@ aks-istio-demo/
 │  ├─ peer-auth-strict.yaml
 │  └─ telemetry.yaml
 └─ azure-pipelines.yaml
-
+```
 1) Prereqs (local + Azure)
 
 CLI/tools: az, kubectl, helm, istioctl, docker, kubelogin
